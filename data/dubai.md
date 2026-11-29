@@ -3,7 +3,7 @@
 ## Lock in the job — by 30 Nov
 
 - [ ] Sign the offer and get the 4 Jan start date confirmed in writing
-- [x] Ask HR exactly what they need for the work visa (passport scan, photo, degree certificate) and send it
+- [ ] Ask HR exactly what they need for the work visa (passport scan, photo, degree certificate) and send it
 - [ ] Ask HR if your degree must be attested (DFAT, then the UAE Embassy) and start it now if so, as it can take weeks
 - [ ] Ask what the company covers: flight, temporary housing, relocation allowance, health insurance
 - [ ] Check your notice period, then resign and agree your last day
