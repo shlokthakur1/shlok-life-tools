@@ -7,7 +7,7 @@
 - [x] Ask HR if your degree must be attested (DFAT, then the UAE Embassy) and start it now if so, as it can take weeks
 - [x] Ask what the company covers: flight, temporary housing, relocation allowance, health insurance
 - [ ] Check your notice period, then resign and agree your last day
-- [ ] Check your passport has at least 6 months left on it
+- [x] Check your passport has at least 6 months left on it
 
 ## Book the big things — by 7 Dec
 
